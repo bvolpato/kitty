@@ -28,7 +28,7 @@ require (
 	golang.org/x/exp v0.0.0-20230801115018-d63ba01acd4b
 	golang.org/x/image v0.41.0
 	golang.org/x/sys v0.43.0
-	golang.org/x/text v0.37.0
+	golang.org/x/text v0.39.0
 	howett.net/plist v1.0.1
 )
 
